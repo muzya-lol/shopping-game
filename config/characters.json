@@ -1,0 +1,732 @@
+{
+  "version": "9",
+  "mode": "whole_sprite",
+  "canvas": [
+    240,
+    400
+  ],
+  "anchor": [
+    120,
+    380
+  ],
+  "presets": {
+    "female": [
+      {
+        "id": "female_01",
+        "label": "Повседневный",
+        "path": "assets/characters/female/01_casual.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          398,
+          0,
+          624,
+          434
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_01.png",
+        "hair_luminance": [
+          39.545,
+          104.23
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_02",
+        "label": "Свитер",
+        "path": "assets/characters/female/02_knit.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          624,
+          0,
+          869,
+          434
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_02.png",
+        "hair_luminance": [
+          86.997,
+          196.089
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_03",
+        "label": "Карго",
+        "path": "assets/characters/female/03_utility.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          869,
+          0,
+          1104,
+          434
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_03.png",
+        "hair_luminance": [
+          52.825,
+          139.219
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_04",
+        "label": "Классика",
+        "path": "assets/characters/female/04_classic.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          1104,
+          0,
+          1330,
+          434
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_04.png",
+        "hair_luminance": [
+          39.463,
+          109.353
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_05",
+        "label": "Худи",
+        "path": "assets/characters/female/05_hoodie.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          1330,
+          0,
+          1566,
+          434
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_05.png",
+        "hair_luminance": [
+          47.769,
+          163.11
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_06",
+        "label": "Платье",
+        "path": "assets/characters/female/06_dress.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          1566,
+          0,
+          1792,
+          434
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_06.png",
+        "hair_luminance": [
+          67.555,
+          162.436
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_middle_01",
+        "label": "Жакет",
+        "path": "assets/characters/female/middle_01.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          211,
+          291,
+          325,
+          550
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_middle_01.png",
+        "hair_luminance": [
+          40.257,
+          89.26
+        ],
+        "visual_age": "middle",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_middle_02",
+        "label": "Деловой образ",
+        "path": "assets/characters/female/middle_02.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          347,
+          291,
+          460,
+          550
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_middle_02.png",
+        "hair_luminance": [
+          55.766,
+          166.993
+        ],
+        "visual_age": "middle",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_middle_03",
+        "label": "Кардиган и шарф",
+        "path": "assets/characters/female/middle_03.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          484,
+          291,
+          598,
+          550
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_middle_03.png",
+        "hair_luminance": [
+          40.399,
+          86.196
+        ],
+        "visual_age": "middle",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_senior_01",
+        "label": "Кардиган и сумка",
+        "path": "assets/characters/female/senior_01.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          211,
+          562,
+          325,
+          802
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_senior_01.png",
+        "hair_luminance": [
+          56.121,
+          168.524
+        ],
+        "visual_age": "senior",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_senior_02",
+        "label": "Светлый свитер",
+        "path": "assets/characters/female/senior_02.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          347,
+          562,
+          460,
+          802
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_senior_02.png",
+        "hair_luminance": [
+          61.335,
+          202.83
+        ],
+        "visual_age": "senior",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "female_senior_03",
+        "label": "Шаль",
+        "path": "assets/characters/female/senior_03.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          484,
+          562,
+          598,
+          802
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/female_senior_03.png",
+        "hair_luminance": [
+          59.143,
+          184.737
+        ],
+        "visual_age": "senior",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      }
+    ],
+    "male": [
+      {
+        "id": "male_01",
+        "label": "Повседневный",
+        "path": "assets/characters/male/01_casual.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          111,
+          0,
+          355,
+          473
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_01.png",
+        "hair_luminance": [
+          37.865,
+          110.229
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_02",
+        "label": "Рубашка",
+        "path": "assets/characters/male/02_shirt.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          355,
+          0,
+          628,
+          473
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_02.png",
+        "hair_luminance": [
+          46.123,
+          166.181
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_03",
+        "label": "Карго",
+        "path": "assets/characters/male/03_utility.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          628,
+          0,
+          894,
+          473
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_03.png",
+        "hair_luminance": [
+          72.803,
+          186.904
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_04",
+        "label": "Свитер",
+        "path": "assets/characters/male/04_knit.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          894,
+          0,
+          1153,
+          473
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_04.png",
+        "hair_luminance": [
+          38.164,
+          154.729
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_05",
+        "label": "Жилет",
+        "path": "assets/characters/male/05_vest.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          1153,
+          0,
+          1419,
+          473
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_05.png",
+        "hair_luminance": [
+          44.324,
+          182.179
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_06",
+        "label": "Пальто",
+        "path": "assets/characters/male/06_coat.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          1419,
+          0,
+          1685,
+          473
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_06.png",
+        "hair_luminance": [
+          37.979,
+          125.846
+        ],
+        "visual_age": "young",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_middle_01",
+        "label": "Свитер и карго",
+        "path": "assets/characters/male/middle_01.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          665,
+          291,
+          785,
+          550
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_middle_01.png",
+        "hair_luminance": [
+          41.747,
+          91.239
+        ],
+        "visual_age": "middle",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_middle_02",
+        "label": "Рубашка и очки",
+        "path": "assets/characters/male/middle_02.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          810,
+          291,
+          920,
+          550
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_middle_02.png",
+        "hair_luminance": [
+          45.36,
+          122.997
+        ],
+        "visual_age": "middle",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_middle_03",
+        "label": "Оливковая куртка",
+        "path": "assets/characters/male/middle_03.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          943,
+          291,
+          1053,
+          550
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_middle_03.png",
+        "hair_luminance": [
+          50.338,
+          157.902
+        ],
+        "visual_age": "middle",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_senior_01",
+        "label": "Классический жакет",
+        "path": "assets/characters/male/senior_01.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          665,
+          562,
+          785,
+          802
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_senior_01.png",
+        "hair_luminance": [
+          59.751,
+          206.728
+        ],
+        "visual_age": "senior",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_senior_02",
+        "label": "Жилет и кепка",
+        "path": "assets/characters/male/senior_02.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          810,
+          562,
+          920,
+          802
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_senior_02.png",
+        "hair_luminance": [
+          53.837,
+          203.273
+        ],
+        "visual_age": "senior",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      },
+      {
+        "id": "male_senior_03",
+        "label": "Стёганый жилет",
+        "path": "assets/characters/male/senior_03.png",
+        "width": 240,
+        "height": 400,
+        "anchor": {
+          "x": 120,
+          "y": 380
+        },
+        "type": "whole_sprite",
+        "source_crop": [
+          943,
+          562,
+          1053,
+          802
+        ],
+        "status": "ready",
+        "hair_mask": "assets/characters/masks/male_senior_03.png",
+        "hair_luminance": [
+          57.019,
+          215.032
+        ],
+        "visual_age": "senior",
+        "hair_mask_method": "v9_face_core_and_hairline_color_guard",
+        "facial_hair_recolor": false
+      }
+    ]
+  },
+  "independent_clothing": false,
+  "recolor": true,
+  "hair_colors": [
+    {
+      "id": "black",
+      "label": "Чёрный",
+      "color": "#3e3635"
+    },
+    {
+      "id": "dark_brown",
+      "label": "Тёмный каштан",
+      "color": "#594039"
+    },
+    {
+      "id": "chestnut",
+      "label": "Каштановый",
+      "color": "#88543d"
+    },
+    {
+      "id": "light_brown",
+      "label": "Русый",
+      "color": "#a17e5e"
+    },
+    {
+      "id": "blond",
+      "label": "Блонд",
+      "color": "#d9b17c"
+    },
+    {
+      "id": "ginger",
+      "label": "Рыжий",
+      "color": "#b66443"
+    },
+    {
+      "id": "gray",
+      "label": "Седой",
+      "color": "#a6a29c"
+    },
+    {
+      "id": "pink",
+      "label": "Пыльно-розовый",
+      "color": "#ae797d"
+    }
+  ],
+  "age_groups": [
+    "18–24",
+    "25–34",
+    "35–44",
+    "45–59",
+    "60+"
+  ],
+  "age_default_hair": {
+    "18–24": "original",
+    "25–34": "original",
+    "35–44": "original",
+    "45–59": "original",
+    "60+": "original"
+  },
+  "age_visual_note": "5 статистических групп, 3 визуальные группы; самостоятельные цельные спрайты. Цвет волос не зависит от возраста.",
+  "age_visual_map": {
+    "18–24": "young",
+    "25–34": "young",
+    "35–44": "middle",
+    "45–59": "middle",
+    "60+": "senior"
+  }
+}
